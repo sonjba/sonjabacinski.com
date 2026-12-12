@@ -3,25 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <link rel="canonical" href="https://sonjabacinski.com/">
-  <meta name="description" content="Software developer with a finance background: Python pipelines, integrations and reconciliation for financial data. Currently building Liquet.">
- 
-  <meta property="og:title" content="Sonja Bacinski - Finance Meets Software Engineering">
-  <meta property="og:description" content="Software developer with a finance background: Python pipelines, integrations and reconciliation for financial data. Currently building Liquet.">
+
+  <!-- SEO -->
+  <title>Sonja Bacinski | Financial Systems & Implementation Engineer</title>
+  <meta name="description" content="Financial systems and implementation engineer with a background in finance and software engineering, focused on data workflows, integrations and reconciliation.">
+
+  <!-- Open Graph / LinkedIn / Facebook -->
+  <meta property="og:title" content="Sonja Bacinski | Financial Systems & Implementation Engineer">
+  <meta property="og:description" content="Working at the intersection of finance and software engineering, building reliable data workflows, integrations and financial systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sonjabacinski.com/">
   <meta property="og:image" content="https://sonjabacinski.com/images/sonja.jpg">
-  
+  <meta property="og:image:alt" content="Sonja Bacinski">
+
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sonja Bacinski - Finance Meets Software Engineering">
-  <meta name="twitter:description" content="Software developer with a finance background: Python pipelines, integrations and reconciliation for financial data. Currently building Liquet.">
+  <meta name="twitter:title" content="Sonja Bacinski | Financial Systems & Implementation Engineer">
+  <meta name="twitter:description" content="Finance meets software engineering. Financial data workflows, integrations and reliable systems.">
   <meta name="twitter:image" content="https://sonjabacinski.com/images/sonja.jpg">
-  
-  <title>Sonja Bacinski - Software Developer | Python &amp; Financial Data</title>
-  <link rel="icon" type="image/svg+xml" href="images/sb-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/sb-logo.png">
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top" class="home">
@@ -99,52 +110,17 @@
       <!-- About -->
       <section id="about" aria-label="About me">
         <h2 class="section-heading">About</h2>
-        <p class="m-only m-about">
-          I started in finance and moved into software engineering, combining financial knowledge
-          with data pipelines, integrations and systems design.
-        </p>
-        <div class="split d-only">
+        <div class="split">
           <div class="split-main">
           <p>
-            My career started in finance. In 2018, as a finance intern in Denmark, I prepared the
-            monthly bank reconciliations: the company's records on one side, the bank's on the
-            other, and a reason for every difference. I didn't know it then, but that job would
-            follow me into engineering.
+            I started in finance, doing bank reconciliations by hand, matching the bank statement to the books line by line. That taught me the habit I still start every project with: understand how the work is really done before building a system for it.
           </p>
           <p>
-            Later I co-founded a small e-commerce business, trained in Salesforce and joined
-            Globant's graduate programme as a junior Salesforce consultant. Alongside all of it I
-            studied computing at Birkbeck, University of London: a foundation degree in 2024, then
-            a BSc in 2026, which I finished while working full-time.
+            I moved into software and spent a year and a half at Exaloan, a fintech, building Python pipelines for financial data. The one I&rsquo;m proudest of reads the statements partners send by email and files them automatically, and it flags anything it can&rsquo;t label instead of guessing. My BSc thesis at Birkbeck grew out of the same work, modelling loan data as a graph.
           </p>
           <p>
-            That job was at Exaloan, a fintech connecting institutional investors with loan
-            originators. In my first year I built a pipeline that went into production. It reads
-            the statements partners send by email, files them, classifies every transaction and
-            reconciles the monthly cash balances: the same kind of work I used to do by hand. For
-            my thesis, I then spent six months modelling the company's lending data as a graph.
+            Today I&rsquo;m an Implementation Engineer at Grath, part of AutoRek, helping clients get onto a reconciliation platform. Outside work I write about building finance systems you can check, including AI that knows when to say it isn&rsquo;t sure.
           </p>
-          <p>
-            Now I'm building Liquet in public. Rules match a firm's cash records against its bank
-            statement, an AI agent explains what's left, and a person signs off.
-          </p>
-          <p>
-            I'm looking for a role where I connect systems and work closely with the people who
-            use them: integration, implementation or data engineering in financial services. My
-            favourite moment in any project is when a messy process becomes something people trust.
-          </p>
-          <ul class="skills">
-            <li>Python</li>
-            <li>SQL</li>
-            <li>ETL &amp; data pipelines</li>
-            <li>REST APIs &amp; OAuth2</li>
-            <li>Data mapping &amp; validation</li>
-            <li>Reconciliation</li>
-            <li>ArangoDB (graph &amp; document)</li>
-            <li>AWS Lambda</li>
-            <li>FIX 4.4</li>
-            <li>Git</li>
-          </ul>
           </div>
         <aside class="split-aside" aria-label="Currently building and latest writing">
           <h3>Currently building</h3>
@@ -158,14 +134,16 @@
       </section>
 
       <!-- What Colleagues Say -->
-      <section id="testimonials" class="d-only" aria-label="What colleagues say">
-        <h2 class="section-heading">What Colleagues Say</h2>
-        <div class="split">
-          <div class="split-main">
-            <blockquote class="testimonial">
+      <section id="testimonials" aria-label="What colleagues say">
+        <p class="exp-eyebrow">Testimonial</p>
+        <h2 class="exp-heading">What Colleagues Say.</h2>
+        <blockquote class="testimonial testimonial-card">
+              <div class="testimonial-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+              </div>
               <p class="testimonial-quote">
-                &ldquo;What stood out most was her growth&hellip; Her communication was a real
-                strength throughout&mdash;clear, proactive, and dependable.&rdquo;
+                What stood out most was her growth&hellip; Her communication was a real
+                strength throughout&mdash;clear, proactive, and dependable.
               </p>
               <footer class="testimonial-attribution">
                 <span class="testimonial-name">Luca Andre Frignani</span>
@@ -174,9 +152,7 @@
                   View full recommendation on LinkedIn &rarr;
                 </a>
               </footer>
-            </blockquote>
-          </div>
-        </div>
+        </blockquote>
       </section>
 
       <!-- Experience -->
@@ -185,32 +161,42 @@
         <h2 class="exp-heading">Where I&rsquo;ve worked.</h2>
         <div class="exp-grid">
           <div class="exp-card">
-            <div class="exp-logo">G</div>
-            <p class="exp-company"><a href="https://www.grath.com/" target="_blank" rel="noopener">Grath</a></p>
+            <div class="exp-card-header">
+              <div class="exp-logo">G</div>
+              <p class="exp-company"><a href="https://www.grath.com/" target="_blank" rel="noopener">Grath</a></p>
+            </div>
             <p class="exp-role">Implementation Engineer</p>
             <p class="exp-dates">Nov 2026 &ndash; Present</p>
           </div>
           <div class="exp-card">
-            <div class="exp-logo exp-logo-dark">E</div>
-            <p class="exp-company"><a href="https://www.exaloan.com/" target="_blank" rel="noopener">Exaloan AG</a></p>
+            <div class="exp-card-header">
+              <div class="exp-logo exp-logo-dark">E</div>
+              <p class="exp-company"><a href="https://www.exaloan.com/" target="_blank" rel="noopener">Exaloan AG</a></p>
+            </div>
             <p class="exp-role">Junior Software Developer</p>
             <p class="exp-dates">Jan 2025 &ndash; Jun 2026</p>
           </div>
           <div class="exp-card">
-            <div class="exp-logo exp-logo-green">G</div>
-            <p class="exp-company"><a href="https://www.globant.com/" target="_blank" rel="noopener">Globant</a></p>
+            <div class="exp-card-header">
+              <div class="exp-logo exp-logo-green">G</div>
+              <p class="exp-company"><a href="https://www.globant.com/" target="_blank" rel="noopener">Globant</a></p>
+            </div>
             <p class="exp-role">Junior Salesforce Consultant</p>
             <p class="exp-dates">Sep 2023 &ndash; Mar 2024</p>
           </div>
           <div class="exp-card">
-            <div class="exp-logo exp-logo-blue">Z</div>
-            <p class="exp-company">Zolibri</p>
+            <div class="exp-card-header">
+              <div class="exp-logo exp-logo-blue">Z</div>
+              <p class="exp-company">Zolibri</p>
+            </div>
             <p class="exp-role">Co-founder</p>
             <p class="exp-dates">Jan 2022 &ndash; Aug 2023</p>
           </div>
           <div class="exp-card">
-            <div class="exp-logo exp-logo-purple">A</div>
-            <p class="exp-company"><a href="https://www.aperian.com/" target="_blank" rel="noopener">Aperian Global</a></p>
+            <div class="exp-card-header">
+              <div class="exp-logo exp-logo-purple">A</div>
+              <p class="exp-company"><a href="https://www.aperian.com/" target="_blank" rel="noopener">Aperian Global</a></p>
+            </div>
             <p class="exp-role">Finance Intern</p>
             <p class="exp-dates">Feb 2018 &ndash; Jul 2018</p>
           </div>
